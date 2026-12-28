@@ -2,6 +2,23 @@
 # with gendered words. Nothing changes until the player answers.
 # The conversation takes the one of Monika After Story as reference.
 
+init -990 python:
+    if hasattr(store, "jn_submod_utils"):
+        store.jn_submod_utils.Submod(
+            author="The Encoders Club",
+            name="JN Pronouns",
+            description=_("Choose how Natsuki addresses you in translated dialogue."),
+            version="1.0.0"
+        )
+
+init -989 python:
+    if hasattr(store, "sup_utils"):
+        store.sup_utils.SubmodUpdater(
+            submod="JN Pronouns",
+            user_name="The-Encoders-Club",
+            repository_name="JN-Pronouns"
+        )
+
 # "M", "F" or "X". None until the player answers
 default persistent.jn_player_gender = None
 default persistent.jn_player_is_trans = False

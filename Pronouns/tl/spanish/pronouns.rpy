@@ -235,6 +235,9 @@ translate spanish jn_pronouns_closing_1d3f6959:
 
 translate spanish strings:
 
+    old "Choose how Natsuki addresses you in translated dialogue."
+    new "Elige cómo se dirige a ti Natsuki en los diálogos traducidos."
+
     old "I'm a guy."
     new "Soy un chico."
 
