@@ -46,7 +46,7 @@ translate spanish talk_jn_pronouns_ask_3b4d00b8:
 translate spanish talk_jn_pronouns_ask_0ed75968:
 
     # n "So...{w=0.3} what are you?" nointeract
-    n "Así que... {w=0.3}¿qué eres?" nointeract
+    n "Así que... {w=0.3}¿cómo te identificas?" nointeract
 
 translate spanish talk_jn_pronouns_ask_9d7459f7:
 
@@ -166,7 +166,7 @@ translate spanish jn_pronouns_neither_373ce4bd:
 translate spanish jn_pronouns_neither_3967087a:
 
     # n 1fchsm "You're {i}you{/i}.{w=0.2} I can work with that."
-    n 1fchsm "Tú eres {i}tú{/i}. {w=0.2}Con eso me basta."
+    n 1fchsm "Tú eres {i}tú{/i}. {w=0.2}Y con eso me basta."
 
 translate spanish jn_pronouns_trans_6eb712bf:
 
@@ -221,12 +221,12 @@ translate spanish jn_pronouns_closing_3fce87fc:
 translate spanish jn_pronouns_closing_aebcc87c:
 
     # n 2fcsssl "For the record,{w=0.2} I like you just the way you are."
-    n 2fcsssl "Que conste que, {w=0.2}me caes bien tal como eres."
+    n 2fcsssl "Que conste que {w=0.2}me caes bien tal como eres."
 
 translate spanish jn_pronouns_closing_1effe0e3:
 
     # n 2fllpol "D-{w=0.2}don't make it weird."
-    n 2fllpol "N-{w=0.2}No lo hagas raro."
+    n 2fllpol "¡N-{w=0.2}No creas que digo esto todos los días!"
 
 translate spanish jn_pronouns_closing_1d3f6959:
 
